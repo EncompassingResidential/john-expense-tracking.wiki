@@ -49,6 +49,6 @@ const element = (
   <h1 className="header">This is JSX 2/15/22 4:03 pm {Date.now()}</h1>
 )
 console.log(JSON.stringify(element))
-// {"type":"h1","key":null,"ref":null,<br>
-"props":{"className":"header","children":["This is JSX 2/15/22 4:03 pm ",1644961580301]},"_owner":null,"_store":{}}
+// {"type":"h1","key":null,"ref":null,<
+    "props":{"className":"header","children":["This is JSX 2/15/22 4:03 pm ",1644961580301]},"_owner":null,"_store":{}}
 ```
