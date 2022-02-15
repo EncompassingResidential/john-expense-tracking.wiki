@@ -30,8 +30,14 @@ git branch -a     [to show local and remote branches]
 
 ## React commands
 
-VSC PS> npx create-react-app@latest expense-tracker
-VSC PS> cd expense-tracker
-VSC PS> npm start
+In my VSC (Visual Studio Code) App in it's Terminal < Ctrl-` is Switch to Terminal or Hide it ><br>
+
+[Note: I use Power Shell for my Terminal hence the PS> ]
+
+PS> npx create-react-app@latest expense-tracker
+
+PS> cd expense-tracker
+
+PS> npm start
 
 '''
