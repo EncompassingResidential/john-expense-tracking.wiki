@@ -15,13 +15,17 @@ git checkout main
 
 ### Merge in the changes from master branch
 git merge master
+
 git add --all
+
 git commit -m "<commit comment here>"
 
 git show "to show latest commit and hash."
 
 git branch        [to show local branches]
+
 git branch -r     [to show remote branches]
+
 git branch -a     [to show local and remote branches]
 
 ## React commands
