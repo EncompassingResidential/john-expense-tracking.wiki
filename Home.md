@@ -28,10 +28,10 @@ git branch -r     [to show remote branches]
 
 git branch -a     [to show local and remote branches]
 
-This shows the differences from the previous version of the file in a subdirectory
+This shows the differences from the previous version of the file in a subdirectory<br>
 `git diff HEAD~1 expense-tracker/src/App.js`
 
-This shows the differences from the current and the 3rd version Back from the HEAD of the file in a subdirectory
+This shows the differences from the current and the 3rd version Back from the HEAD of the file in a subdirectory<br>
 `git diff HEAD~3 expense-tracker/src/App.js`
 
 ## React commands
