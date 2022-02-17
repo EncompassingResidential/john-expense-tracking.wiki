@@ -28,6 +28,12 @@ git branch -r     [to show remote branches]
 
 git branch -a     [to show local and remote branches]
 
+This shows the differences from the previous version of the file in a subdirectory
+`git diff HEAD~1 expense-tracker/src/App.js`
+
+This shows the differences from the current and the 3rd version Back from the HEAD of the file in a subdirectory
+`git diff HEAD~3 expense-tracker/src/App.js`
+
 ## React commands
 
 In my VSC (Visual Studio Code) App in it's Terminal < Ctrl-` is Switch to Terminal or Hide it ><br>
