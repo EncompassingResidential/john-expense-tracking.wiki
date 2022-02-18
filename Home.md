@@ -52,16 +52,14 @@ PS> npm start
 
 [Adding Images, Fonts and Files to React App](https://create-react-app.dev/docs/adding-images-fonts-and-files/)
 
-[-](https://daveceddia.com/react-image-tag/)
+[React Image Tage](https://daveceddia.com/react-image-tag/)
 
 
 
 ## HTML Learning
-https://developer.mozilla.org/en-US/docs/Web/CSS/::marker
+[CSS Marker used for Bullet Point manipulation](https://developer.mozilla.org/en-US/docs/Web/CSS/::marker)
 
-This one stated Do Not use `<br>` for breaks because they cause havoc for Accessibility Readers.<br>
-https://developer.mozilla.org/en-US/docs/Web/HTML/Element/br
-
+[This Developer Mozilla page](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/br) one stated Do Not use `<br>` for breaks because they cause havoc for Accessibility Readers.<br>
 
 ## Javascript [Re-]learnings
 
