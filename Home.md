@@ -50,9 +50,9 @@ PS> cd expense-tracker
 PS> npm start
 ```
 
-https://create-react-app.dev/docs/adding-images-fonts-and-files/
+[Adding Images, Fonts and Files to React App](https://create-react-app.dev/docs/adding-images-fonts-and-files/)
 
-https://daveceddia.com/react-image-tag/
+[-](https://daveceddia.com/react-image-tag/)
 
 
 
