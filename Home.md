@@ -47,6 +47,19 @@ PS> cd expense-tracker
 PS> npm start
 
 '''
+https://create-react-app.dev/docs/adding-images-fonts-and-files/
+
+https://daveceddia.com/react-image-tag/
+
+
+
+## HTML Learning
+https://developer.mozilla.org/en-US/docs/Web/CSS/::marker
+
+This one stated Do Not use `<br>` for breaks because they cause havoc for Accessibility Readers.<br>
+https://developer.mozilla.org/en-US/docs/Web/HTML/Element/br
+
+
 ## Javascript [Re-]learnings
 
 Oh yes, JSON.stringify() can help you show / print out what objects contents are.  e.g. 
