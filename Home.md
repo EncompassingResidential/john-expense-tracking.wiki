@@ -8,12 +8,13 @@ It tracks the Actor's typed in expenses with local browser storage.
 ## git commands learning
 [GitHub John's Expense Tracking](https://github.com/EncompassingResidential/John-Expense-Tracking.git)
 
-git remote add origin "https://github.com/EncompassingResidential/John-Expense-Tracking.git"
+`git remote add origin "https://github.com/EncompassingResidential/John-Expense-Tracking.git"`
 
 ### switched to main branch
-git checkout main
+`git checkout main`
 
 ### Merge in the changes from master branch
+```
 git merge master
 
 git add --all
@@ -27,6 +28,7 @@ git branch        [to show local branches]
 git branch -r     [to show remote branches]
 
 git branch -a     [to show local and remote branches]
+```
 
 This shows the differences from the previous version of the file in a subdirectory<br>
 `git diff HEAD~1 expense-tracker/src/App.js`
