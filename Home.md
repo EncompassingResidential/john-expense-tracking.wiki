@@ -55,7 +55,7 @@ PS> npm start
 [React Image Tage](https://daveceddia.com/react-image-tag/)
 
 [Chris Sev's How to Add Fonts to a React Project](https://www.better.dev/how-to-add-fonts-to-a-react-project)
-Shows Google fonts example and different ways to use.[^1]
+Shows Google fonts example and different ways to use[^1].
 
 [^1]: HTML link, npm install WebFontLoader, React public/font folder and CSS' @font-face
 
