@@ -6,7 +6,7 @@ It tracks the Actor's typed in expenses with local browser storage.
 # Commands used and learned
 
 ## git commands learning
-[GitHub John's Expense Tracking](https://github.com/EncompassingResidential/John-Expense-Tracking.git)
+[Click here to get John's Expense Tracking on GitHub](https://github.com/EncompassingResidential/John-Expense-Tracking.git)
 
 `git remote add origin "https://github.com/EncompassingResidential/John-Expense-Tracking.git"`
 
