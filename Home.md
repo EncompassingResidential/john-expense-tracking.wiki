@@ -40,13 +40,14 @@ In my VSC (Visual Studio Code) App in it's Terminal < Ctrl-` is Switch to Termin
 
 [Note: I use Power Shell for my Terminal hence the PS> ]
 
+```
 PS> npx create-react-app@latest expense-tracker
 
 PS> cd expense-tracker
 
 PS> npm start
+```
 
-'''
 https://create-react-app.dev/docs/adding-images-fonts-and-files/
 
 https://daveceddia.com/react-image-tag/
