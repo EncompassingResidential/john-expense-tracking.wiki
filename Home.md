@@ -42,7 +42,7 @@ Creating ⬢ john-expense-tracking... !
 ```
 
 My base / default website was up.  Nothing set up yet, No Code uploaded or ran on heroku.
-`https://john-expense-tracking.herokuapp.com/`
+[my heroku Expense Tracking App john-expense-tracking.herokuapp.com](https://john-expense-tracking.herokuapp.com/`)
 
 Next is trying to get a basic React App uploaded and talking to my Github account.
 
