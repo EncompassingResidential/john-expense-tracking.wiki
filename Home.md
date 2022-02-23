@@ -7,7 +7,6 @@ It tracks the Actor's typed in expenses with local browser storage.
 
 ## heroku commands learning
 
-```
 A [Heroku](heroku.com) created a login account
 
 B [ Instructions for heroku setup](https://devcenter.heroku.com/articles/heroku-cli)
@@ -15,7 +14,6 @@ B [ Instructions for heroku setup](https://devcenter.heroku.com/articles/heroku-
 C [Downloaded from heroku.com CLI for Windows](https://devcenter.heroku.com/articles/heroku-cli)
 
 D restarted my VSC environment and it picked up the new heroku environment variables.
-```
 
 PS > `heroku --version`
 ```
