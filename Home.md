@@ -41,6 +41,16 @@ Creating ⬢ john-expense-tracking... !
  !    Name john-expense-tracking is already taken
 ```
 
+My base / default website was up.  Nothing set up yet, No Code uploaded or ran on heroku.
+`https://john-expense-tracking.herokuapp.com/`
+
+Next is trying to get a basic React App uploaded and talking to my Github account.
+
+In `heroku -> setting` I added Node.js as base package.
+
+(Following this website for heroku install instructions of React App)[https://github.com/mars/create-react-app-buildpack#usage]
+
+
 
 ```
 For funsies I tried URL [https://random-name-here.herokuapp.com/](https://random-name-here.herokuapp.com/) and heroku responded on 02/23/2022 @ 07:53:58 PACific time with webpage of:
