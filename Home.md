@@ -21,6 +21,7 @@ heroku/7.59.2 win32-x64 node-v12.21.0
 ```
 I decided to do two phase authentication for my account so heroku had me download the Salesforce Authentication App from my Smart Phone App store.  Salesforce owns Heroku or does it's security. It's also mentioned in the heroku Terms of Service.
 `I logged into the Salesforce Authentication App and did what it bade me do...`
+
 PS > `heroku login`
 ```
 heroku: Press any key to open up the browser to login or q to exit:
