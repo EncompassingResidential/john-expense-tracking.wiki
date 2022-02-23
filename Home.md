@@ -7,8 +7,35 @@ It tracks the Actor's typed in expenses with local browser storage.
 
 ## heroku commands learning
 
-`heroku create john-expense-tracking --buildpack mars/create-react-app`
+```
+A [Heroku](heroku.com) created a login account
 
+B [ Instructions for heroku setup](https://devcenter.heroku.com/articles/heroku-cli)
+
+C [Downloaded from heroku.com CLI for Windows](https://devcenter.heroku.com/articles/heroku-cli)
+
+D restarted my VSC environment and it picked up the new heroku environment variables.
+
+PS > `heroku --version`
+heroku/7.59.2 win32-x64 node-v12.21.0
+
+PS > `heroku login`
+heroku: Press any key to open up the browser to login or q to exit:
+Opening browser to https://cli-auth.heroku.com/auth/cli/browser/ef4cbf13-bdb5-4582-8241-dd6d9cf85ae2?requestor=SFMyNTY.g2gDbQAAAAw3My4xMS4yNi4yMzZuBgCwJkAnfwFiAAFRgA.bu-E3O7R0nOOaBiLCLslmJnWkACtaaZ-h7xo_QYoKqk
+Logging in... done
+Logged in as encompassing.residential@gmail.com
+
+PS > `heroku create`
+Creating app... done, ⬢ gentle-crag-64091
+https://gentle-crag-64091.herokuapp.com/ | https://git.heroku.com/gentle-crag-64091.git
+
+PS > `heroku create john-expense-tracking --buildpack mars/create-react-app`    
+Creating ⬢ john-expense-tracking... !
+ !    Name john-expense-tracking is already taken
+```
+
+
+```
 For funsies I tried URL [https://random-name-here.herokuapp.com/](https://random-name-here.herokuapp.com/) and heroku responded on 02/23/2022 @ 07:53:58 PACific time with webpage of:
 ```
 // 20220223075358
@@ -19,8 +46,33 @@ For funsies I tried URL [https://random-name-here.herokuapp.com/](https://random
 }
 ```
 
+## npm and other commands to get versions of code used:
+```
+PS > npm view react version
+17.0.2
+
+PS john-expense-tracking> npm list --depth 0
+C:\Users\johnc\Documents\Computer\SDMM\john-expense-tracking
+└── (empty)
+
+PS john-expense-tracking> cd expense-tracking
+
+PS john-expense-tracking\expense-tracker> npm list --depth 0 
+expense-tracker@0.1.0 C:\Users\johnc\Documents\Computer\SDMM\john-expense-tracking\expense-tracker
+├── @testing-library/jest-dom@5.16.2
+├── @testing-library/react@12.1.2
+├── @testing-library/user-event@13.5.0
+├── react-dom@17.0.2
+├── react-scripts@5.0.0
+├── react@17.0.2
+└── web-vitals@2.1.4
+```
+
 ## git commands learning
 [Click here to get John's Expense Tracking on GitHub](https://github.com/EncompassingResidential/John-Expense-Tracking.git)
+
+`git --version`
+git version 2.35.1.windows.2
 
 `git remote add origin "https://github.com/EncompassingResidential/John-Expense-Tracking.git"`
 
