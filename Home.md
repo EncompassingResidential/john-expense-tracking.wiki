@@ -5,6 +5,18 @@ It tracks the Actor's typed in expenses with local browser storage.
 
 # Commands used and learned
 
+## heroku commands learning
+
+For funsies I tried URL [https://random-name-here.herokuapp.com/](https://random-name-here.herokuapp.com/) and heroku responded on 02/23/2022 with webpage of:
+```
+// 20220223075358
+// https://random-name-here.herokuapp.com/
+
+{
+  "message": "Name Generator App"
+}
+```
+
 ## git commands learning
 [Click here to get John's Expense Tracking on GitHub](https://github.com/EncompassingResidential/John-Expense-Tracking.git)
 
