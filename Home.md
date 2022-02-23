@@ -15,21 +15,27 @@ B [ Instructions for heroku setup](https://devcenter.heroku.com/articles/heroku-
 C [Downloaded from heroku.com CLI for Windows](https://devcenter.heroku.com/articles/heroku-cli)
 
 D restarted my VSC environment and it picked up the new heroku environment variables.
+```
 
 PS > `heroku --version`
+```
 heroku/7.59.2 win32-x64 node-v12.21.0
-
+```
 PS > `heroku login`
+```
 heroku: Press any key to open up the browser to login or q to exit:
 Opening browser to https://cli-auth.heroku.com/auth/cli/browser/ef4cbf13-bdb5-4582-8241-dd6d9cf85ae2?requestor=SFMyNTY.g2gDbQAAAAw3My4xMS4yNi4yMzZuBgCwJkAnfwFiAAFRgA.bu-E3O7R0nOOaBiLCLslmJnWkACtaaZ-h7xo_QYoKqk
 Logging in... done
 Logged in as encompassing.residential@gmail.com
+```
 
 PS > `heroku create`
+```
 Creating app... done, ⬢ gentle-crag-64091
 https://gentle-crag-64091.herokuapp.com/ | https://git.heroku.com/gentle-crag-64091.git
-
+```
 PS > `heroku create john-expense-tracking --buildpack mars/create-react-app`    
+```
 Creating ⬢ john-expense-tracking... !
  !    Name john-expense-tracking is already taken
 ```
@@ -37,7 +43,7 @@ Creating ⬢ john-expense-tracking... !
 
 ```
 For funsies I tried URL [https://random-name-here.herokuapp.com/](https://random-name-here.herokuapp.com/) and heroku responded on 02/23/2022 @ 07:53:58 PACific time with webpage of:
-```
+
 // 20220223075358
 // https://random-name-here.herokuapp.com/
 
