@@ -48,7 +48,7 @@ Next is trying to get a basic React App uploaded and talking to my Github accoun
 
 In `heroku -> setting` I added Node.js as base package.
 
-(Following this website for heroku install instructions of React App)[https://github.com/mars/create-react-app-buildpack#usage]
+[Following this website for heroku install instructions of React App](https://github.com/mars/create-react-app-buildpack#usage)
 
 
 
