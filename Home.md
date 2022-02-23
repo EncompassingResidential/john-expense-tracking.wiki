@@ -7,6 +7,8 @@ It tracks the Actor's typed in expenses with local browser storage.
 
 ## heroku commands learning
 
+`heroku create john-expense-tracking --buildpack mars/create-react-app`
+
 For funsies I tried URL [https://random-name-here.herokuapp.com/](https://random-name-here.herokuapp.com/) and heroku responded on 02/23/2022 @ 07:53:58 PACific time with webpage of:
 ```
 // 20220223075358
