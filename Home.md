@@ -2,53 +2,10 @@ Welcome to the john-expense-tracking wiki!
 This is my 1st React Framework App called John's Expense Tracker.
 
 ```
-HERE is 2/24/2022 7:20 am heroku tail
+HERE is 2/24/2022 7:20 am heroku logs --tail
+
 PS C:\Users\johnc\Documents\Computer\SDMM\john-expense-tracking> heroku logs --tail
-2022-02-24T15:07:40.018745+00:00 app[web.1]: (Use `node --trace-deprecation ...` to show where the warning was created)
-2022-02-24T15:07:40.018948+00:00 app[web.1]: (node:29) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning: 'onBeforeSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
-2022-02-24T15:07:40.253200+00:00 heroku[web.1]: State changed from starting to up
-2022-02-24T15:07:40.695996+00:00 app[web.1]: Starting the development server...
-2022-02-24T15:07:40.696005+00:00 app[web.1]:
-2022-02-24T15:07:55.035612+00:00 app[web.1]: Compiled with warnings.
-2022-02-24T15:07:55.035618+00:00 app[web.1]: 
-2022-02-24T15:07:55.035986+00:00 app[web.1]: src/MainContent.js
-2022-02-24T15:07:55.035989+00:00 app[web.1]: Line 26:13:  Using target="_blank" without rel="noreferrer" (which implies rel="noopener") is a security risk in older browsers: 
-see https://mathiasbynens.github.io/rel-noopener/#recommendations  react/jsx-no-target-blank
-2022-02-24T15:07:55.035990+00:00 app[web.1]:
-2022-02-24T15:07:55.035990+00:00 app[web.1]: src/data.js
-2022-02-24T15:07:55.035991+00:00 app[web.1]: Line 2:1:  Assign array to a variable before exporting as module default  import/no-anonymous-default-export
-2022-02-24T15:07:55.036014+00:00 app[web.1]:
-2022-02-24T15:07:55.036014+00:00 app[web.1]: Search for the keywords to learn more about each warning.
-2022-02-24T15:07:55.036036+00:00 app[web.1]: To ignore, add // eslint-disable-next-line to the line before.
-2022-02-24T15:07:55.036036+00:00 app[web.1]:
-2022-02-24T15:07:55.082622+00:00 app[web.1]: assets by path static/ 1.55 MiB
-2022-02-24T15:07:55.082623+00:00 app[web.1]: asset static/js/bundle.js 1.48 MiB [emitted] (name: main) 1 related asset
-2022-02-24T15:07:55.082627+00:00 app[web.1]: asset static/media/earth_image.0d61699a9ac938d59358.png 40.9 KiB [emitted] [immutable] [from: src/images/earth_image.png] (auxiliary name: main)
-2022-02-24T15:07:55.082627+00:00 app[web.1]: asset static/media/map_flag_pngguru.fcf5bbf960e5fd21bd62.png 21.8 KiB [emitted] [immutable] [from: src/images/map_flag_pngguru.png] (auxiliary name: main)
-2022-02-24T15:07:55.082628+00:00 app[web.1]: asset index.html 2.17 KiB [emitted]
-2022-02-24T15:07:55.082628+00:00 app[web.1]: asset asset-manifest.json 380 bytes [emitted]
-2022-02-24T15:07:55.082629+00:00 app[web.1]: runtime modules 28.2 KiB 13 modules
-2022-02-24T15:07:55.082629+00:00 app[web.1]: modules by path ./node_modules/ 1.34 MiB 98 modules
-2022-02-24T15:07:55.082630+00:00 app[web.1]: modules by path ./src/ 25.2 KiB (javascript) 62.7 KiB (asset)
-2022-02-24T15:07:55.082630+00:00 app[web.1]: javascript modules 25.1 KiB
-2022-02-24T15:07:55.082630+00:00 app[web.1]: modules by path ./src/*.js 13 KiB
-2022-02-24T15:07:55.082631+00:00 app[web.1]: ./src/index.js 1.74 KiB [built] [code generated]
-2022-02-24T15:07:55.082631+00:00 app[web.1]: + 4 modules
-2022-02-24T15:07:55.082631+00:00 app[web.1]: modules by path ./src/*.css 12.1 KiB
-2022-02-24T15:07:55.082632+00:00 app[web.1]: ./src/index.css 2.72 KiB [built] [code generated]
-2022-02-24T15:07:55.082632+00:00 app[web.1]: + 3 modules
-2022-02-24T15:07:55.082633+00:00 app[web.1]: asset modules 84 bytes (javascript) 62.7 KiB (asset)
-2022-02-24T15:07:55.082633+00:00 app[web.1]: ./src/images/earth_image.png 42 bytes (javascript) 40.9 KiB (asset) [built] [code generated]
-2022-02-24T15:07:55.082634+00:00 app[web.1]: ./src/images/map_flag_pngguru.png 42 bytes (javascript) 21.8 KiB (asset) [built] [code generated]
-2022-02-24T15:07:55.082634+00:00 app[web.1]:
-2022-02-24T15:07:55.082635+00:00 app[web.1]: WARNING in src/MainContent.js
-2022-02-24T15:07:55.082636+00:00 app[web.1]: Line 26:13:  Using target="_blank" without rel="noreferrer" (which implies rel="noopener") is a security risk in older browsers: 
-see https://mathiasbynens.github.io/rel-noopener/#recommendations  react/jsx-no-target-blank
-2022-02-24T15:07:55.082636+00:00 app[web.1]: 
-2022-02-24T15:07:55.082636+00:00 app[web.1]: src/data.js
-2022-02-24T15:07:55.082636+00:00 app[web.1]: Line 2:1:  Assign array to a variable before exporting as module default  import/no-anonymous-default-export
-2022-02-24T15:07:55.082637+00:00 app[web.1]:
-2022-02-24T15:07:55.082637+00:00 app[web.1]: webpack 5.69.1 compiled with 1 warning in 15012 ms
+
 2022-02-24T15:08:40.160980+00:00 app[api]: Deploy 9d0b8403 by user encompassing.residential@gmail.com
 2022-02-24T15:08:40.160980+00:00 app[api]: Release v11 created by user encompassing.residential@gmail.com
 2022-02-24T15:08:40.445978+00:00 heroku[web.1]: Restarting
