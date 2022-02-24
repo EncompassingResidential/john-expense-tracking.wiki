@@ -1,9 +1,8 @@
 Welcome to the john-expense-tracking wiki!
 This is my 1st React Framework App called John's Expense Tracker.
 
+#H3 HERE is 2/24/2022 7:20 am heroku logs --tail 
 ```
-HERE is 2/24/2022 7:20 am heroku logs --tail
-
 PS C:\Users\johnc\Documents\Computer\SDMM\john-expense-tracking> heroku logs --tail
 
 2022-02-24T15:08:40.160980+00:00 app[api]: Deploy 9d0b8403 by user encompassing.residential@gmail.com
@@ -72,6 +71,147 @@ see https://mathiasbynens.github.io/rel-noopener/#recommendations  react/jsx-no-
 2022-02-24T15:11:06.314620+00:00 heroku[router]: at=info method=GET path="/style.css" host=john-expense-tracking.herokuapp.com request_id=6a1f20cc-9a26-419c-bd6c-bfb2d8387c62 fwd="73.11.26.236" dyno=web.1 connect=0ms service=10ms status=200 bytes=1466 protocol=http
 2022-02-24T15:11:07.416894+00:00 heroku[router]: at=info method=GET path="/static/media/map_flag_pngguru.fcf5bbf960e5fd21bd62.png" host=john-expense-tracking.herokuapp.com request_id=a2a15d63-3efa-4727-9950-07aed962cd34 fwd="73.11.26.236" dyno=web.1 connect=0ms service=5ms status=200 bytes=22675 protocol=http
 
+```
+
+#H3 Here is the heroku build log
+
+```
+git add --all
+git commit -m "commit descrption"
+git push
+
+PS C:\Users\johnc\Documents\Computer\SDMM\john-expense-tracking> heroku restart      
+
+Restarting dynos on ⬢ john-expense-tracking... done
+
+PS C:\Users\johnc\Documents\Computer\SDMM\john-expense-tracking> git push heroku main
+
+Enumerating objects: 20, done.
+Counting objects: 100% (20/20), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (14/14), done.
+Writing objects: 100% (14/14), 13.91 KiB | 103.00 KiB/s, done.
+Total 14 (delta 10), reused 0 (delta 0), pack-reused 0
+remote: Compressing source files... done.
+remote: Building source:
+remote: 
+remote: -----> Building on the Heroku-20 stack
+remote: -----> Using buildpack: heroku/nodejs
+remote: -----> Node.js app detected
+remote:        
+remote: -----> Creating runtime environment
+remote:
+remote:        NPM_CONFIG_LOGLEVEL=error
+remote:        NODE_VERBOSE=false
+remote:        NODE_ENV=production
+remote:        NODE_MODULES_CACHE=true
+remote:
+remote: -----> Installing binaries
+remote:        engines.node (package.json):  16.x
+remote:        engines.npm (package.json):   unspecified (use default)
+remote:
+remote:        Resolving node version 16.x...
+remote:        Downloading and installing node 16.14.0...
+remote:        Using default npm version: 8.3.1
+remote:        
+remote: -----> Restoring cache
+remote:        - node_modules
+remote:        
+remote: -----> Installing dependencies
+remote:        Installing node modules
+remote:        
+remote:        added 1238 packages, and audited 1239 packages in 26s
+remote:
+remote:        169 packages are looking for funding
+remote:          run `npm fund` for details
+remote:
+remote:        6 moderate severity vulnerabilities
+remote:
+remote:        To address all issues (including breaking changes), run:
+remote:          npm audit fix --force
+remote:
+remote:        Run `npm audit` for details.
+remote:        
+remote: -----> Build
+remote:        Running build
+remote:        
+remote:        > expense-tracker@0.1.0 build
+remote:        > react-scripts build
+remote:
+remote:        Creating an optimized production build...
+remote:        Compiled with warnings.
+remote:
+remote:        src/MainContent.js
+remote:          Line 26:13:  Using target="_blank" without rel="noreferrer" (which implies rel="noopener") is a security risk in older browsers: see https://mathiasbynens.github.io/rel-noopener/#recommendations  react/jsx-no-target-blank
+remote:
+remote:        src/data.js
+remote:          Line 2:1:  Assign array to a variable before exporting as module default  import/no-anonymous-default-export
+remote:
+remote:        Search for the keywords to learn more about each warning.
+remote:        To ignore, add // eslint-disable-next-line to the line before.
+remote:
+remote:        File sizes after gzip:
+remote:
+remote:          43.96 kB  build/static/js/main.306e0586.js
+remote:          742 B     build/static/css/main.9d99a4b7.css
+remote:
+remote:        The project was built assuming it is hosted at /.
+remote:        You can control this with the homepage field in your package.json.
+remote:
+remote:        The build folder is ready to be deployed.
+remote:        You may serve it with a static server:
+remote:
+remote:          npm install -g serve
+remote:          serve -s build
+remote:
+remote:        Find out more about deployment here:
+remote:
+remote:          https://cra.link/deployment
+remote:
+remote:        
+remote: -----> Caching build
+remote:        - node_modules
+remote:        
+remote: -----> Pruning devDependencies
+remote:        
+remote:        up to date, audited 1239 packages in 2s
+remote:
+remote:        169 packages are looking for funding
+remote:          run `npm fund` for details
+remote:
+remote:        6 moderate severity vulnerabilities
+remote:
+remote:        To address all issues (including breaking changes), run:
+remote:          npm audit fix --force
+remote:
+remote:        Run `npm audit` for details.
+remote:        
+remote: -----> Build succeeded!
+remote: -----> Discovering process types
+remote:        Procfile declares types     -> (none)
+remote:        Default types for buildpack -> web
+remote:
+remote: -----> Compressing...
+remote:        Done: 77M
+remote:        Released v11
+remote:        https://john-expense-tracking.herokuapp.com/ deployed to Heroku
+remote:
+remote:  !
+remote:  ! ## Warning - The same version of this code has already been built: 9d0b8403eceac464dcdd516f21dddc9100f718b4
+remote:  !
+remote:  ! We have detected that you have triggered a build from source code with version 9d0b8403eceac464dcdd516f21dddc9100f718b4
+remote:  ! at least twice. One common cause of this behavior is attempting to deploy code from a different branch.
+remote:  !
+remote:  ! If you are developing on a branch and deploying via git you must run:
+remote:  !
+remote:  !     git push heroku <branchname>:main
+remote:  !
+remote:  ! This article goes into details on the behavior:
+remote:  !   https://devcenter.heroku.com/articles/duplicate-build-version
+remote:
+remote: Verifying deploy... done.
+To https://git.heroku.com/john-expense-tracking.git
+   45dfd99e..9d0b8403  main -> main
 ```
 
 It tracks the Actor's typed in expenses with local browser storage.
