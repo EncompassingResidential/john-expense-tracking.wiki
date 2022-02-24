@@ -57,6 +57,10 @@ In `heroku -> setting` I added Node.js as base package.
 
 `PS > heroku git:remote -a john-expense-tracking`
 
+To send to Github
+`PS > git push`
+
+This is the BIG Push to heroku (The autobuild feature of heroku might not need this line but get the code updates from Github directly)
 `PS > git push heroku main`
 
 To test on my machine : local VSC terminal
