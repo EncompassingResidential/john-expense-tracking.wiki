@@ -119,6 +119,13 @@ git version 2.35.1.windows.2
 
 `git remote add origin "https://github.com/EncompassingResidential/John-Expense-Tracking.git"`
 
+check your remote status:
+`git remote -v`
+```
+origin  https://github.com/Software-Development-Mastermind/pull-request-project.git (fetch)
+origin  https://github.com/Software-Development-Mastermind/pull-request-project.git (push)
+```
+
 ### switched to main branch
 `git checkout main`
 
@@ -137,6 +144,7 @@ git branch        [to show local branches]
 git branch -r     [to show remote branches]
 
 git branch -a     [to show local and remote branches]
+
 ```
 
 This shows the differences from the previous version of the file in a subdirectory<br>
