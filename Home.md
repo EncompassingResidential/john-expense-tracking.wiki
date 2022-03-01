@@ -145,6 +145,8 @@ git branch -r     [to show remote branches]
 
 git branch -a     [to show local and remote branches]
 
+git config --list  [to show a list of Environment Variables, such as login username]
+
 ```
 
 This shows the differences from the previous version of the file in a subdirectory<br>
