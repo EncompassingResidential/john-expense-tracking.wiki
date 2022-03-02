@@ -200,7 +200,7 @@ console.log(JSON.stringify(element))
 
 ## VSC Visual Studio Code learnings
 
-(How to change all selected text `TO ALL UPPER` or `to all lower`)[https://stackoverflow.com/questions/35184509/make-selected-block-of-text-uppercase]
+[How to change all selected text `TO ALL UPPER` or `to all lower`](https://stackoverflow.com/questions/35184509/make-selected-block-of-text-uppercase)
 ```
 It has you map keys to Ctrl + Shift + u or Ctrl + Shift + l
 but I like what Ctrl + Shift + l does 
