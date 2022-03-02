@@ -198,6 +198,15 @@ console.log(JSON.stringify(element))
     "_owner":null,"_store":{}}
 ```
 
+## VSC Visual Studio Code learnings
+
+(How to change all selected text `TO ALL UPPER` or `to all lower`)[https://stackoverflow.com/questions/35184509/make-selected-block-of-text-uppercase]
+```
+It has you map keys to Ctrl + Shift + u or Ctrl + Shift + l
+but I like what Ctrl + Shift + l does 
+so I changed the key bindings to Ctrl + Alt + u and Ctrl + Alt + l
+```
+
 ## Heroku logs
 
 ###H3 HERE is 2/24/2022 7:20 am heroku logs --tail 
