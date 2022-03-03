@@ -180,6 +180,8 @@ Shows Google fonts example and different ways to use:
 2. npm install WebFontLoader
 3. React public/font folder and CSS' @font-face
 
+[React adding Background image](https://www.freecodecamp.org/news/react-background-image-tutorial-how-to-set-backgroundimage-with-inline-css-style/)
+
 ## HTML Learning
 [CSS Marker used for Bullet Point manipulation](https://developer.mozilla.org/en-US/docs/Web/CSS/::marker)
 
