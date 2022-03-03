@@ -182,6 +182,8 @@ Shows Google fonts example and different ways to use:
 
 [React adding Background image](https://www.freecodecamp.org/news/react-background-image-tutorial-how-to-set-backgroundimage-with-inline-css-style/)
 
+[React adding browser Local Storage](https://www.tutorialspoint.com/localstorage-in-reactjs)
+
 ## HTML Learning
 [CSS Marker used for Bullet Point manipulation](https://developer.mozilla.org/en-US/docs/Web/CSS/::marker)
 
