@@ -111,6 +111,18 @@ expense-tracker@0.1.0 C:\Users\johnc\Documents\Computer\SDMM\john-expense-tracki
 └── web-vitals@2.1.4
 ```
 
+## Yarn commands to install React BootStrap CSS library framework
+
+[YouTube React Bootstrap Tutorial](https://www.youtube.com/watch?v=8pKjULHzs0s)
+
+The author did not include this npm installing yarn command:
+
+PS > `npm install --global yarn`
+
+PS > `yarn add bootstrap react-bootstrap`
+
+PS > `yarn start`
+
 ## git commands learning
 [Click here to get John's Expense Tracking on GitHub](https://github.com/EncompassingResidential/John-Expense-Tracking.git)
 
