@@ -138,6 +138,13 @@ PS > `yarn add bootstrap react-bootstrap`
 His said this will open a Chrome browser with yarn, but I think it opens up default system internet browser..
 PS > `yarn start`
 
+## Boostrap learnings MUCH to learn you do Padawan...
+
+Form submit changed with Bootstrap when I used Bootstrap "Button" element instead of React / JavaScript "button" element: 
+
+[This React-Bootstrap Doc page seems simplest implementation of handleSubmit](https://react-bootstrap.github.io/forms/validation/)
+[VERY complex way of handling handleSubmit with you implement your own Render ](https://newbedev.com/add-a-react-bootstrap-alert-to-handlesubmit-in-formik)
+
 ## git commands learning
 [Click here to get John's Expense Tracking on GitHub](https://github.com/EncompassingResidential/John-Expense-Tracking.git)
 
