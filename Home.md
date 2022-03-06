@@ -121,7 +121,7 @@ Then in the Powershell terminal it doesn't recognize yarn
 `yarn : File C:\Program Files\nodejs\yarn.ps1 cannot be loaded because running scripts is disabled on this system. For more information, see about_Execution_Policies at 
 https:/go.microsoft.com/fwlink/?LinkID=135170.`
 
-[Here person new how to update Powershell settings in VSC](https://stackoverflow.com/questions/56199111/visual-studio-code-cmd-error-cannot-be-loaded-because-running-scripts-is-disabl/67420296#67420296)
+[Here person knew how to update Powershell settings in VSC](https://stackoverflow.com/questions/56199111/visual-studio-code-cmd-error-cannot-be-loaded-because-running-scripts-is-disabl/67420296#67420296)
 
 But they didn't say how to edit VSC settings.json file properly / correctly.
 
