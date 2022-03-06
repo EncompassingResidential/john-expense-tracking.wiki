@@ -229,6 +229,8 @@ console.log(JSON.stringify(element))
     "_owner":null,"_store":{}}
 ```
 
+[This showed me how to use internal Javascript function Intl.NumberFormat to format World Currencies and numbers.](https://code-boxx.com/format-number-currency-string-javascript/)
+
 ## VSC Visual Studio Code learnings
 
 [How to change all selected text `TO ALL UPPER` or `to all lower`](https://stackoverflow.com/questions/35184509/make-selected-block-of-text-uppercase)
