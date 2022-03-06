@@ -113,14 +113,29 @@ expense-tracker@0.1.0 C:\Users\johnc\Documents\Computer\SDMM\john-expense-tracki
 
 ## Yarn commands to install React BootStrap CSS library framework
 
-[YouTube React Bootstrap Tutorial](https://www.youtube.com/watch?v=8pKjULHzs0s)
-
-The author did not include this npm installing yarn command:
+npm installing yarn command:
 
 PS > `npm install --global yarn`
 
+Then in the Powershell terminal it doesn't recognize yarn
+`yarn : File C:\Program Files\nodejs\yarn.ps1 cannot be loaded because running scripts is disabled on this system. For more information, see about_Execution_Policies at 
+https:/go.microsoft.com/fwlink/?LinkID=135170.`
+
+[Here person new how to update Powershell settings in VSC](https://stackoverflow.com/questions/56199111/visual-studio-code-cmd-error-cannot-be-loaded-because-running-scripts-is-disabl/67420296#67420296)
+
+But they didn't say how to edit VSC settings.json file properly / correctly.
+
+[This person shows how to edit a settings.json file properly for VSC to read it.](https://blueprogrammer.com/2020/06/07/example-settings-json-for-vs-code/)
+
+[This www Classic Yarn Pkg shows how to use yarn options and files](https://classic.yarnpkg.com/en/docs/cli/)
+
+Now can follow along with this Bootstrap tutorial and other Bootstap tutorials that use yarn on command line
+
+[YouTube React Bootstrap Tutorial](https://www.youtube.com/watch?v=8pKjULHzs0s)
+
 PS > `yarn add bootstrap react-bootstrap`
 
+His said this will open a Chrome browser with yarn, but I think it opens up default system internet browser..
 PS > `yarn start`
 
 ## git commands learning
