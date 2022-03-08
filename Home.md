@@ -115,6 +115,14 @@ expense-tracker@0.1.0 C:\Users\johnc\Documents\Computer\SDMM\john-expense-tracki
 
 ## Yarn commands to install React BootStrap CSS library framework
 
+THIS was a mistake, several website said to use yarn to install Bootstrap, but I actually didn't need to as of 3/07/2022. 
+
+ `npm install Bootstrap` works just fine.
+
+If you accidentally install Bootstrap with yarn to backtrack, I just deleted the project directory yarn generated file `yarn.lock`.
+
+Then after you install Bootstrap with npm then there should be Bootstrap reference(s) in the `package-lock.json` file.
+
 npm installing yarn command:
 
 PS > `npm install --global yarn`
