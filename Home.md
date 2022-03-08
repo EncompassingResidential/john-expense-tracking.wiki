@@ -174,9 +174,16 @@ origin  https://github.com/Software-Development-Mastermind/pull-request-project.
 ### switched to main branch
 `git checkout main`
 
+to switch between branches
+`git switch [branch name]`
+
 ### Merge in the changes from master branch
 ```
-git merge master
+Was in master branch.
+
+git checkout main   Now on main branch
+
+git merge master   Now merging master branch into current branch which in this case is main.
 
 git add --all
 
