@@ -1,5 +1,9 @@
-Welcome to the john-expense-tracking wiki!
+Welcome to John's Expense Tracking App wiki!
 This is my 1st React Framework App called John's Expense Tracker.
+
+[You can find my CV Resume here at Linked In www](https://www.linkedin.com/in/johntritz/)
+
+[click here for my personal Life Coach website](https://www.soberjourneycopilot.com/)
 
 ![John Expense App Example of Screen](https://user-images.githubusercontent.com/94155021/157295240-c537368b-6d18-4a3e-8c2a-4617159727e3.jpg)
 
