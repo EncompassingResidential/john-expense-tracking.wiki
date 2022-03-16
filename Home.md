@@ -55,7 +55,7 @@ My base / default website was up.  Nothing set up yet, No Code uploaded or ran o
 
 Next is trying to get a basic React App uploaded and talking to my Github account.
 
-In `heroku -> setting` I added Node.js as base package.
+In `heroku -> setting` I added Node.js as a buildpack / base package.
 
 [Following this website for heroku install instructions of React App](https://github.com/mars/create-react-app-buildpack#usage)
 
